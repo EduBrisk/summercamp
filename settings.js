@@ -5,6 +5,8 @@ window.CAMP_CONTACT={
   phones:[['+919061268885','+91 90612 68885'],['+919061269992','+91 90612 69992']],
   email:'celebrate@edubrisk.com',
   site:'https://edubrisk.github.io/Edubrisk_Website/',
+  /* The camps a parent can choose when registering. */
+  camps:['April 2027','May 2027'],
   /* PAYMENT QR. Put EduBrisk's UPI ID between the quotes to make the QR code real, for example upi:'name@bank'.
      While upi is empty the site shows a sample QR that cannot take money. amount: digits only, or leave empty. */
   upi:'',
