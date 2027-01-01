@@ -102,3 +102,11 @@ nav{flex:1;margin:0;gap:28px;justify-content:flex-end}.cap{position:relative;dis
 @media(max-width:860px){.hero{padding-top:0}}
 @media(max-width:860px){#lay{top:0}}
 html{scroll-padding-top:75px}@media(max-width:640px){html{scroll-padding-top:65px}}
+
+/* garden map: our own numbers, and a photo card for the chosen place */
+.mi{width:min(100%,calc(var(--mh)*1.3535));aspect-ratio:2600/1921}.mi button{width:28px;height:28px;margin:-14px 0 0 -14px;background:#d3261c;color:#fff;border:2px solid #fff;font:700 .86rem/1 var(--s);box-shadow:0 2px 6px #04231a66}.mi button:hover{background:var(--ink);box-shadow:none}.mi button.on{background:var(--ink);z-index:2}.mi button.on::before{inset:-8px}
+#mt{z-index:3;width:272px;display:grid;gap:3px;padding:8px 8px 13px;border-radius:14px;background:#fff;color:var(--ink);white-space:normal;box-shadow:0 18px 44px -14px #04231a;margin-top:0;transform:translate(-50%,0)}#mt[hidden]{display:none}#mt img{width:100%;height:auto;aspect-ratio:16/11;object-fit:cover;border-radius:8px;margin-bottom:6px}#mt b{font:700 1.16rem/1.2 var(--s);padding:0 8px}#mt span{font:400 1rem/1.4 "DM Sans",sans-serif;color:var(--soft);padding:0 8px}#mt b:first-child{padding-top:6px}
+.pl button{grid-template-columns:34px 1fr 58px}.pl button img{width:58px;height:44px;object-fit:cover;border-radius:8px}
+@media(max-width:860px){.mi{width:680px}#mt{width:236px}}
+@media(max-width:860px){#map[open]{grid-template-rows:max-content max-content}.mc{overflow:visible}}
+@media(max-width:860px){.mw{place-items:start}}
